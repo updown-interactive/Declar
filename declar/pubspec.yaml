@@ -1,0 +1,29 @@
+name: declar
+version: 1.0.1
+description: >
+  Declar is a lightweight, declarative, and expressive utility framework for Dart and Flutter. 
+  It provides functional utilities, smart extensions, and result types that make code elegant, 
+  readable, and composable — inspired by SwiftUI-style declarative patterns.
+
+repository: https://github.com/updown-interactive/Declar.git
+issue_tracker: https://github.com/updown-interactive/Declar/issues
+homepage: https://github.com/updown-interactive/Declar#readme
+documentation: https://github.com/updown-interactive/Declar#readme
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  # No external dependencies required — Declar is a pure Dart utility library.
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+
+topics:
+  - declarative
+  - utilities
+  - functional
+  - reactive
+  - dart
+
